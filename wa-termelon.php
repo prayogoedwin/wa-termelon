@@ -42,7 +42,7 @@ function fwr_add_admin_menu() {
         'WA-TERMELON',
         'WA-TERMELON',
         'manage_options',
-        'form-wa-redirect',
+        'wa-termelon',
         'fwr_rekap_page',
         'dashicons-whatsapp',
         25
@@ -50,21 +50,21 @@ function fwr_add_admin_menu() {
     
     // Sub menu: Rekap (default)
     add_submenu_page(
-        'form-wa-redirect',
+        'wa-termelon',
         'Rekap Data',
         'Rekap',
         'manage_options',
-        'form-wa-redirect',
+        'wa-termelon',
         'fwr_rekap_page'
     );
     
     // Sub menu: Settings
     add_submenu_page(
-        'form-wa-redirect',
+        'wa-termelon',
         'Settings',
         'Settings',
         'manage_options',
-        'form-wa-redirect-settings',
+        'wa-termelon-settings',
         'fwr_settings_page'
     );
 }
