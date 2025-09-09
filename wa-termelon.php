@@ -175,12 +175,12 @@ function fwr_settings_page() {
         <p>Use this shortcode in any page or post:</p>
         <code>[form_wa_redirect]</code><br><br>
         <p>Or with custom prefix:</p>
-        <code>[form_wa_redirect prefix="#GMT"]</code><br>
-        <code>[form_wa_redirect prefix="#GMT2"]</code><br>
+        <code>[form_wa_redirect prefix="#ABC"]</code><br>
+        <code>[form_wa_redirect prefix="#ABC"]</code><br>
         <code>[form_wa_redirect prefix="Custom Text"]</code>
         
         <h3>ID FORM</h3>
-        <p>id form = 'fwr-form-gmt' (digunakan untuk definisikan google tag manager)</p>
+        <p>id form = 'fwr-form-watermelon' (digunakan untuk definisikan google tag manager)</p>
         
         <h3>Elementor</h3>
         <p>1. Add a "Shortcode" widget to your page</p>
@@ -583,7 +583,7 @@ function fwr_form_shortcode($atts = []) {
     
     ob_start();
     
-    $form_id = 'fwr-form-gmt';
+    $form_id = 'fwr-form-watermelon';
     ?>
     
     <form id="<?php echo esc_attr($form_id); ?>" class="fwr-form" method="post">
